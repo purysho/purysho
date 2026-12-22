@@ -9,9 +9,9 @@ I teach English across primary and higher education in China and build practical
 ## Flagship educational products
 
 <table><tr>
-<td width="33%" valign="top"><a href="https://github.com/purysho/EduBoard"><img src="assets/eduboard-card.svg" alt="EduBoard — Teacher workspace and family portal" width="100%"/></a><br/><img src="https://raw.githubusercontent.com/purysho/EduBoard/main/docs/screenshots/dashboard.png" alt="EduBoard application screenshot" width="100%"/><br/><strong>EduBoard</strong> — Teacher workspace and family portal<br/><a href="https://github.com/purysho/EduBoard">Repository</a></td>
-<td width="33%" valign="top"><a href="https://github.com/purysho/Margin"><img src="assets/margin-card.svg" alt="Margin — Teacher-supervised AI feedback" width="100%"/></a><br/><img src="https://raw.githubusercontent.com/purysho/Margin/main/docs/screenshots/review.png" alt="Margin application screenshot" width="100%"/><br/><strong>Margin</strong> — Teacher-supervised AI feedback<br/><a href="https://github.com/purysho/Margin">Repository</a></td>
-<td width="33%" valign="top"><a href="https://github.com/purysho/ClassGraph"><img src="assets/classgraph-card.svg" alt="ClassGraph — Explainable classroom analysis" width="100%"/></a><br/><img src="https://raw.githubusercontent.com/purysho/ClassGraph/main/docs/screenshots/classgraph-overview.png" alt="ClassGraph application screenshot" width="100%"/><br/><strong>ClassGraph</strong> — Explainable classroom analysis<br/><a href="https://github.com/purysho/ClassGraph">Repository</a></td>
+<td width="33%" valign="top"><a href="https://github.com/purysho/EduBoard"><img src="assets/eduboard-card.svg" alt="EduBoard — Teacher workspace and family portal" width="100%"/></a><br/><strong>EduBoard</strong> — Teacher workspace and family portal<br/><a href="https://github.com/purysho/EduBoard">Repository</a></td>
+<td width="33%" valign="top"><a href="https://github.com/purysho/Margin"><img src="assets/margin-card.svg" alt="Margin — Teacher-supervised AI feedback" width="100%"/></a><br/><strong>Margin</strong> — Teacher-supervised AI feedback<br/><a href="https://github.com/purysho/Margin">Repository</a></td>
+<td width="33%" valign="top"><a href="https://github.com/purysho/ClassGraph"><img src="assets/classgraph-card.svg" alt="ClassGraph — Explainable classroom analysis" width="100%"/></a><br/><strong>ClassGraph</strong> — Explainable classroom analysis<br/><a href="https://github.com/purysho/ClassGraph">Repository</a></td>
 </tr></table>
 
 [EduBoard website](https://edu-board.com) · [Try Margin](https://margin.purysho.workers.dev)
@@ -60,6 +60,14 @@ Browser links are project entry points; consult each repository for current depl
 - Minimise unnecessary data collection and infrastructure.
 - Make classroom interfaces readable, accessible and practical.
 - Distinguish implementation, testing and verified release readiness.
+
+## Educational design case studies
+
+- [EduBoard](https://github.com/purysho/EduBoard): reducing fragmented teacher administration through a unified workspace.
+- [Orbit](https://github.com/purysho/Orbit): supporting communicative language teaching through structured partner rotations.
+- [Redact](https://github.com/purysho/Redact): translating retrieval practice into progressive recall activities.
+
+These are design rationales, not claims of measured classroom impact.
 
 ## Purysho Labs
 
