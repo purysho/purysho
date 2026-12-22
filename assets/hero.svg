@@ -1,61 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="430" viewBox="0 0 1200 430" role="img" aria-labelledby="title desc">
-  <title id="title">Purysho — Ideas into useful things.</title>
-  <desc id="desc">Dark liquid-glass identity banner with a fragmented geometric mark and gold core.</desc>
-  <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#07090D"/>
-      <stop offset="0.55" stop-color="#0B0E13"/>
-      <stop offset="1" stop-color="#11151C"/>
-    </linearGradient>
-    <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#667487" stop-opacity="0.92"/>
-      <stop offset="0.5" stop-color="#2A323D" stop-opacity="0.96"/>
-      <stop offset="1" stop-color="#0D1117"/>
-    </linearGradient>
-    <linearGradient id="glass2" x1="1" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#7A8799" stop-opacity="0.76"/>
-      <stop offset="0.45" stop-color="#2B333E" stop-opacity="0.96"/>
-      <stop offset="1" stop-color="#10141A"/>
-    </linearGradient>
-    <radialGradient id="gold" cx="35%" cy="28%" r="75%">
-      <stop offset="0" stop-color="#FFE7A6"/>
-      <stop offset="0.35" stop-color="#EBC36A"/>
-      <stop offset="0.72" stop-color="#C38B2E"/>
-      <stop offset="1" stop-color="#875918"/>
-    </radialGradient>
-    <radialGradient id="halo" cx="50%" cy="50%" r="50%">
-      <stop offset="0" stop-color="#D9A84E" stop-opacity="0.20"/>
-      <stop offset="1" stop-color="#D9A84E" stop-opacity="0"/>
-    </radialGradient>
-  </defs>
-
-  <rect width="1200" height="430" rx="32" fill="url(#bg)"/>
-  <path d="M0 344 C230 300 345 430 598 374 C820 325 951 335 1200 289 L1200 430 L0 430 Z" fill="#141923" opacity="0.42"/>
-  <circle cx="286" cy="213" r="145" fill="url(#halo)"/>
-
-  <g transform="translate(286 214)">
-    <path d="M-118,-30 C-115,-90 -72,-124 -16,-132 C-3,-134 7,-124 7,-111 L7,-72 C7,-60 -1,-51 -13,-49 C-46,-45 -69,-27 -75,0 C-78,14 -89,23 -103,20 L-119,17 C-130,15 -137,4 -134,-7 Z" fill="url(#glass)" stroke="#5C6674" stroke-opacity="0.42" stroke-width="2"/>
-    <path d="M36,-126 C74,-117 105,-90 120,-56 C126,-44 120,-31 108,-26 L72,-11 C60,-6 47,-11 42,-23 C31,-48 18,-61 -2,-68 C-14,-72 -20,-84 -16,-96 L-7,-120 C-3,-132 9,-137 21,-132 Z" fill="url(#glass2)" stroke="#707B8A" stroke-opacity="0.42" stroke-width="2"/>
-    <path d="M121,-3 C132,39 117,83 84,111 C74,120 59,117 52,106 L30,74 C23,63 26,49 36,41 C52,28 59,12 56,-6 C54,-19 62,-31 75,-34 L107,-41 C120,-44 130,-35 132,-22 Z" fill="url(#glass)" stroke="#5D6775" stroke-opacity="0.4" stroke-width="2"/>
-    <path d="M42,119 C13,132 -22,133 -53,121 C-65,116 -71,103 -66,91 L-51,56 C-46,44 -33,38 -21,43 C-1,50 15,49 29,41 C41,35 55,38 62,49 L80,78 C87,90 83,104 71,111 Z" fill="url(#glass2)" stroke="#717B88" stroke-opacity="0.4" stroke-width="2"/>
-    <path d="M-97,56 C-80,81 -60,99 -36,109" fill="none" stroke="#303744" stroke-width="18" stroke-linecap="round"/>
-  </g>
-
-  <g transform="translate(286 214)">
-    <circle r="52" fill="url(#gold)" stroke="#F2D58D" stroke-opacity="0.65" stroke-width="2"/>
-    <ellipse cx="-14" cy="-18" rx="20" ry="11" fill="#FFF1C7" opacity="0.24" transform="rotate(-28)"/>
-    <path d="M-17,-10 L1,-23 L22,-7 L17,17 L-3,26 L-22,9 Z" fill="#8B5B18" opacity="0.26"/>
-    <circle r="35" fill="none" stroke="#FFF4CF" stroke-opacity="0.22" stroke-width="1.5"/>
-  </g>
-
-  <text x="515" y="157" fill="#F3EFE6" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="72" font-weight="650" letter-spacing="8">PURYSHO</text>
-  <text x="519" y="214" fill="#E4DFD4" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="26" font-weight="520" letter-spacing="0.6">Ideas into useful things.</text>
-  <text x="519" y="255" fill="#929AA6" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="18" font-weight="400">Independent software, tools and systems built with intention.</text>
-
-  <g transform="translate(519 307)">
-    <rect width="85" height="3" rx="1.5" fill="#D9A84E"/>
-    <rect x="100" width="28" height="3" rx="1.5" fill="#5E6672"/>
-    <rect x="143" width="124" height="3" rx="1.5" fill="#2B313A"/>
-  </g>
-  <text x="519" y="351" fill="#69717D" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="12" font-weight="600" letter-spacing="3.4">BUILD • REDUCE • RELEASE</text>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+<title id="title">Purysho — Better tools for better teaching.</title><desc id="desc">Education through engineering. Oliver Mclennan, educator and EdTech developer.</desc>
+<rect width="1200" height="360" rx="28" fill="#142C39"/>
+<g transform="translate(65 85) scale(3.1)">
+<path d="M4 7 Q20 2 29 13 V49 Q17 38 4 43 Z" fill="#F7F5EF"/>
+<path d="M54 7 Q38 2 29 13 V49 Q41 38 54 43 Z" fill="#70C9BB"/>
+<path d="M12 17 L21 20 M12 25 L21 28 M36 23 L42 17 L48 23 M36 30 L42 36 L48 30" stroke="#142C39" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+</g>
+<g font-family="Arial, sans-serif"><text x="290" y="82" fill="#70C9BB" font-size="20" letter-spacing="4" font-weight="700">PURYSHO / EDUCATION THROUGH ENGINEERING</text>
+<text x="290" y="151" fill="#F7F5EF" font-size="48" font-weight="700">Better tools for better teaching.</text>
+<text x="290" y="201" fill="#C7DCD9" font-size="27">Oliver Mclennan · Educator &amp; EdTech developer</text>
+<path d="M290 234 H1110" stroke="#45606B"/>
+<text x="290" y="273" fill="#F7F5EF" font-size="22">Classroom tools · Language learning · Responsible AI</text>
+<text x="290" y="310" fill="#70C9BB" font-size="19">Teacher-first. Privacy-conscious. Built with purpose.</text></g></svg>
