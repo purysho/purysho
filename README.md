@@ -67,7 +67,11 @@ Browser links are project entry points; consult each repository for current depl
 - [Orbit](https://github.com/purysho/Orbit): supporting communicative language teaching through structured partner rotations.
 - [Redact](https://github.com/purysho/Redact): translating retrieval practice into progressive recall activities.
 
+[Read the educational design case studies and evaluation plans](docs/EDUCATIONAL-CASE-STUDIES.md).
+
 These are design rationales, not claims of measured classroom impact.
+
+[Portfolio documentation standard](docs/PORTFOLIO-STANDARD.md).
 
 ## Purysho Labs
 
